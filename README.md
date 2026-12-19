@@ -48,10 +48,7 @@
 
 ## 🗂️ My earlier GitHub account
 
-I've been on GitHub since 2016. My older work is on [@TalhaSultan](https://github.com/TalhaSultan), including:
-
-- [FYP](https://github.com/TalhaSultan/FYP): my final year university project from 2016, an Android game built with Unity and C#
-- [docker-react](https://github.com/TalhaSultan/docker-react): a React app set up with Docker, Docker Compose and Travis CI
+I've been on GitHub since 2016. My older work is on [@TalhaSultan](https://github.com/TalhaSultan)
 
 ## 📫 Connect with me
 
