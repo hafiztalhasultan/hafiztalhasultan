@@ -1,0 +1,86 @@
+% Build: tectonic Hafiz_Talha_Sultan_CV.tex  (or pdflatex)
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage[margin=1.6cm]{geometry}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage[hidelinks,pdftitle={Hafiz Talha Sultan - CV},pdfauthor={Hafiz Talha Sultan}]{hyperref}
+
+\definecolor{accent}{HTML}{C8360D}
+\setlength{\parindent}{0pt}
+\pagestyle{empty}
+\setlist[itemize]{leftmargin=1.2em,itemsep=1pt,topsep=2pt,parsep=0pt}
+\titleformat{\section}{\large\bfseries\color{accent}}{}{0pt}{}[\vspace{-6pt}\rule{\linewidth}{0.5pt}]
+\titlespacing*{\section}{0pt}{9pt}{4pt}
+
+% \job{company}{location}{dates}
+\newcommand{\job}[3]{\textbf{Full-stack developer, #1} \hfill #3\par{\small #2}\par}
+\newcommand{\skill}[2]{\textbf{#1:} #2\par\vspace{2pt}}
+
+\begin{document}
+
+{\LARGE\bfseries Hafiz Talha Sultan}\par\vspace{3pt}
+Full-stack developer, Stockholm, Sweden\par\vspace{3pt}
+\href{mailto:hafiztalhasultan@gmail.com}{hafiztalhasultan@gmail.com} \textbar{}
+\href{tel:+46708777745}{+46 708 777 745} \textbar{}
+\href{https://www.linkedin.com/in/hafiz-talha-sultan/}{linkedin.com/in/hafiz-talha-sultan}\par
+\href{https://github.com/hafiztalhasultan}{github.com/hafiztalhasultan} \textbar{}
+\href{https://hafiztalhasultan.netlify.app/}{hafiztalhasultan.netlify.app}
+
+\section{Profile}
+Full-stack developer with 10 years of experience analysing, designing, developing and integrating
+front-end and back-end applications. Core strength in scalable backend services with Java, Groovy,
+Grails, Kotlin, Spring Boot and Node.js, running on Docker and AWS.
+
+\section{Experience}
+\job{Qbtech}{Stockholm, Sweden}{Jan 2022 -- Present}
+\begin{itemize}
+  \item Work on the Groovy-based system that produces assessment reports, giving clinicians objective data for ADHD diagnosis and treatment.
+  \item Played a major role in designing and implementing the Ktor application.
+  \item Refactored the codebase to improve its overall quality.
+  \item Manage the AWS infrastructure, take technical decisions and support the team.
+\end{itemize}
+\vspace{4pt}
+\job{Northbay Solutions}{Islamabad, Pakistan}{Nov 2021 -- Jan 2022}
+\begin{itemize}
+  \item Built a Node.js application with the Serverless framework, adding and managing AWS API Gateway and Lambda endpoints.
+  \item Maintained legacy React features, reviewed pull requests and worked test-first with Jest.
+\end{itemize}
+\vspace{4pt}
+\job{NMX Global Software}{Islamabad, Pakistan}{Mar 2020 -- Nov 2021}
+\begin{itemize}
+  \item Developed a Java-based product that improves companies' R\&D productivity through planning and scheduling.
+  \item Built the backend with Node.js, Struts2, Java, Spring and Hibernate.
+  \item Received the company's Excellence Award for outstanding performance.
+\end{itemize}
+\vspace{4pt}
+\job{AizTek Technologies}{Islamabad, Pakistan}{Nov 2016 -- Mar 2020}
+\begin{itemize}
+  \item Delivered e-commerce, real estate, funeral-services and event-image products with Java/J2EE.
+  \item Integrated PayPal, Zoom and InfusionSoft, and built front ends with Backbone.js, jQuery and Bootstrap.
+  \item Supervised and led a team of junior software engineers.
+\end{itemize}
+
+\section{Selected projects}
+\begin{itemize}
+  \item \textbf{\href{https://www.qbcheck.com}{QbCheck}:} CE-certified medical device platform that supports ADHD diagnosis, used in 16+ countries.
+  \item \textbf{\href{https://propertyengine.com}{PropertyEngine}:} marketing, sales and post-sale management for real estate developers.
+  \item \textbf{\href{https://www.thefugard.com}{The Fugard}:} theatre and venue management with cinema equipment support.
+  \item \textbf{\href{https://withgrace.co}{WithGrace}:} end-of-life services and pre-paid funeral plan management.
+\end{itemize}
+
+\section{Skills}
+\skill{Backend}{Java, Groovy, Grails, Kotlin, Ktor, Spring Boot, Spring MVC, J2EE, Struts, Hibernate, Node.js, Express, Hapi, GraphQL, REST, Microservices, Sequelize, Quartz}
+\skill{Frontend}{React, TypeScript, JavaScript, HTML, CSS, Sass/Less, Bootstrap, jQuery, Backbone.js, ExtJS, Electron}
+\skill{Data}{PostgreSQL, MySQL, Oracle, PL/SQL, MongoDB}
+\skill{Cloud and tooling}{AWS (EC2, S3, Lambda, API Gateway, Cognito, Route 53, CloudFront), Docker, Terraform, Jenkins, RabbitMQ, Tomcat, Maven, Gradle, Git}
+
+\section{Education and interests}
+\textbf{Bachelor of Computer Science}, FAST-NUCES, Islamabad \hfill 2012 -- 2016\par
+Cricket, table tennis, badminton and multiplayer games.
+
+\end{document}
