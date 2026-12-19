@@ -46,8 +46,16 @@
 | [The Fugard](https://www.thefugard.com) | Theatre and venue management with cinema equipment support |
 | [WithGrace](https://withgrace.co) | End-of-life services and pre-paid funeral plan management |
 
+## 🗂️ My earlier GitHub account
+
+I've been on GitHub since 2016. My older work is on [@TalhaSultan](https://github.com/TalhaSultan), including:
+
+- [FYP](https://github.com/TalhaSultan/FYP): my final year university project from 2016, an Android game built with Unity and C#
+- [docker-react](https://github.com/TalhaSultan/docker-react): a React app set up with Docker, Docker Compose and Travis CI
+
 ## 📫 Connect with me
 
 [![Email](https://img.shields.io/badge/Email-hafiztalhasultan%40gmail.com-D14836?style=flat-square)](mailto:hafiztalhasultan@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-hafiz--talha--sultan-0A66C2?style=flat-square)](https://www.linkedin.com/in/hafiz-talha-sultan/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-hafiztalhasultan.netlify.app-111111?style=flat-square)](https://hafiztalhasultan.netlify.app/)
+[![Earlier GitHub](https://img.shields.io/badge/Earlier_GitHub-TalhaSultan-555555?style=flat-square&logo=github&logoColor=white)](https://github.com/TalhaSultan)
